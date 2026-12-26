@@ -3,7 +3,7 @@
 RESTful API backend for **RentAxis**, a role-based equipment rental marketplace connecting equipment owners and customers with Stripe checkout, server-side search/filtering, and analytics.
 
 ## Live URL
-- Production API: `https://your-render-url.onrender.com`
+- Production API: `https://rentaxis-server.onrender.com`
 
 ## Key Features
 - JWT Authentication & Role-Based Access Control (`verifyToken`, `verifyRenter`, `verifyOwner`, `verifyAdmin`)
